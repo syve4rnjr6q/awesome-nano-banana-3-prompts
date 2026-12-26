@@ -36,7 +36,7 @@ Nano Banana 3 is Google Nano Banana 3 with multi-image editing and precise text.
 
 - **63** prompts in this collection
 - **9** Category
-- Last updated: 2026-12-25
+- Last updated: 2026-12-26
 - apimart.ai/model/nano-banana-3
 
 ## Browse by Category
